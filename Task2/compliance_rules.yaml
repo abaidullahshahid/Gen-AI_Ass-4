@@ -1,0 +1,47 @@
+# Compliance rules for policy-checker. Each rule is concise and actionable.
+rules:
+  - id: R1
+    title: "Presence of Responsible Owner"
+    description: "Document must state a responsible owner (name or role) for the policy and contact info."
+  - id: R2
+    title: "Effective Date and Review Cycle"
+    description: "Policy must include an effective date and a defined review frequency (e.g., annual)."
+  - id: R3
+    title: "Scope Definition"
+    description: "Scope of the policy must be clearly defined including systems, users, and geography."
+  - id: R4
+    title: "Roles and Responsibilities"
+    description: "Policy must list roles and responsibilities and who is accountable for each activity."
+  - id: R5
+    title: "Confidentiality Classification"
+    description: "Policy must define a confidentiality or data classification scheme for covered data types."
+  - id: R6
+    title: "Access Control Requirements"
+    description: "Policy must describe how access is granted, reviewed, and revoked (least privilege)."
+  - id: R7
+    title: "Encryption and Data Protection"
+    description: "Policy must state encryption requirements for data at rest and in transit where applicable."
+  - id: R8
+    title: "Incident Response"
+    description: "Policy must reference incident response procedures and required reporting timelines."
+  - id: R9
+    title: "Third-Party Management"
+    description: "Policy must address third-party/vendor requirements and how vendor compliance is verified."
+  - id: R10
+    title: "Training and Awareness"
+    description: "Policy must require relevant training for employees and state frequency where applicable."
+  - id: R11
+    title: "Retention and Deletion"
+    description: "Policy must describe retention periods and secure deletion procedures."
+  - id: R12
+    title: "Monitoring and Logging"
+    description: "Policy should require logging of critical events and periodic monitoring/alerts."
+  - id: R13
+    title: "Exceptions Process"
+    description: "Policy must describe how to request, approve, and document exceptions."
+  - id: R14
+    title: "Legal and Regulatory References"
+    description: "Policy must reference applicable laws and regulations or state that none apply."
+  - id: R15
+    title: "Enforcement and Disciplinary Measures"
+    description: "Policy must describe consequences for non-compliance and enforcement authority."
